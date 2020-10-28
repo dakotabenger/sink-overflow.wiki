@@ -1,32 +1,190 @@
-# Authentication
+# Login
 
-## Login 
+As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
-1. As a unauthorized user I want to be able to log into the website using a form so I can ask questions, answer questions, vote on answers and add comments.
-2. As an authorized user I want to be redirected to the home screen
-3. As an unregistered user I want to be able to quickly navigate to the register page  
-## Register
+## Questions
 
-1. As an unregistered user I want to be able to create an account using a form so that I can participate on the site.
-2. As a authorized user I want to be redirected to the home screen.
-3. As a registered user I want to be able to quickly navigate to the login page. 
+* Will the user enter a username or an email address to login?
+  > User will login via username and password
+* What routes should we use for login?
+  > User will login via /login route
+* Where should the user be redirected after login?
+  > User will be redirected to the / homepage
+* Will we allow OAuth authentication via a third party?
+  > Not yet -- maybe in a future story
+* What happens if the user doesn't exist yet?
+  > Display the message Invalid Login :( please try again.
+* What happens if the user enters the wrong password?
+  > Display the message Invalid Login :( please try again.
+* Should this story include allowing a user to reset their password?
+  > Not yet -- maybe in a future story
+* Should logging in use session-based or use token-based authentication?
+  > We will use session-based auth for now
 
-# Ask Questions
+## Acceptance Criteria
 
-1. As an authorized user I want to be able to create a question using a form that has a title and content inputs.
-2. As an unauthorized user I want to be redirected to the login page.
-3. As an authorized user I want to be able to attach files to my question. 
+1.  Given that I'm a logged-out user and
+    * When I'm on the /login route
+    * Then there will be a login form with an email and password field and a "Login" button to submit the form.
+2. When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
+    * Then at the top of the form, I will see a red message Invalid Login :( please try again.
+3. When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
+     * Then at the top of the form, I will see a red message Invalid Login :( please try again.
+4. When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
+     * Then I will be redirected to the homepage at the / route.
+5. Given that I am a logged-in user
+     * When I refresh the homepage at the / route
+     * Then I will still be logged in
+6. Given that I am a logged-out user
+      * When I try to navigate to the homepage at the / route
+      * Then I will be redirected to the /login route
 
-# Answer Questions
+# Signup
 
-1. As an authorized user I want to be able to answer questions using a form that has a content input 
-2. As a authorized user I want to be able to attach files to my answer. 
-3. As an unauthorized user I want to be redirect to the home page
+As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Bluebird.
 
-# Upvoting and Downvoting Answers/Questions
+## Questions
 
-1. As an authorized user I want to be able to upvote or downvote on an answer or question.
-2.
-3.
+* Will the user enter a username and an email address to signup?
+* Will we confirm their password during signup?
+* What routes should we use for signup?
+* Where should the user be redirected after signup?
+* Will we allow OAuth authentication via a third party?
+* What happens if the user with the username or email already exists?
+* What happens if the user enters the wrong password confirmation?
 
- 
+## Acceptance Criteria
+
+1. Given that I'm a user who has not signed up yet and
+    * When I'm on the /signup route
+    * Then there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
+2. When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
+    * Then at the top of the form, I will see a red message User with that email or username already exists.
+3. When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
+    * Then at the top of the form, I will see a red message Password must be at least 6 characters long.
+4. When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
+    * Then I will be redirected to the homepage at the / route.
+5. Given that I am a user that just signed up
+    * When I refresh the homepage at the / route
+    * Then I will still be logged in
+
+# Demo User
+
+As a first-time user who just wants to demo Bluebird, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Bluebird without having to go through the trouble of creating a new account.
+
+## Questions
+
+## Acceptance Criteria
+
+
+
+# Logout
+
+As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
+
+## Questions 
+
+## Acceptance Criteria
+
+
+# Create Questions
+
+As a logged-in user, I want to be able to post questions so that I can get answers from the community. 
+
+## Questions
+
+* Will I be able to attach images to my question?
+   > Yes a user will be able to add images.
+* Where will I be redirected after the question is posted?
+   > You will be redirected to the question's page. 
+* Will I be shown a confirmation message when I attempt to post a question?
+   > No, not yet. 
+* Where will I be inputting my question's title and content?
+   > Title will go into a text input and the content will go into a text area input. 
+*  Will there be a cancel button that redirects you away from the form?
+   > Yes, it will redirect you back to the last page you were on.
+*  Will there be a separate page for the form?
+   > Yes.
+
+## Acceptance Criteria
+1. Given that I'm a user who is not signed in
+   * You would be redirected to the /log-in page
+2. When I try to submit a form with no title
+    *  
+# Remove Questions
+
+## Questions
+
+## Acceptance Criteria
+
+# Edit Questions
+
+## Questions
+
+## Acceptance Criteria
+
+# View Questions 
+
+## Questions 
+
+## Acceptance Criteria
+
+# Read Answers 
+
+## Questions
+
+## Acceptance Criteria
+
+# Post Answers 
+
+## Questions
+
+## Acceptance Criteria
+
+# Delete Answers 
+
+## Questions
+
+## Acceptance Criteria
+
+# Get Votes
+
+## Questions 
+
+## Acceptance Criteria
+
+# Post Vote
+
+## Questions 
+
+## Acceptance Criteria
+
+# Delete Vote 
+
+## Questions
+
+## Acceptance Criteria
+
+# Create Comment
+
+## Questions 
+
+## Acceptance Criteria 
+
+# Edit Comment 
+
+## Questions 
+
+## Acceptance Criteria 
+
+# Delete Comments 
+
+## Questions
+
+## Acceptance Criteria 
+
+# Read Comments
+
+## Questions
+
+## Acceptance Criteria
