@@ -4,12 +4,13 @@
 ## 1. Authentication
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
+- Users can't use certain features without logging in
 
 
 ## 2. Questions
 - Users can view and submit questions
 - Users can delete/edit their questions
-- Users can't use certain features without logging in
+
 
 ## 3. Answers
 - Users can view and submit answers
