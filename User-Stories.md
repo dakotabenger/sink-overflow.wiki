@@ -110,7 +110,8 @@ As a logged-in user, I want to be able to post questions so that I can get answe
 1. Given that I'm a user who is not signed in
    * You would be redirected to the /log-in page
 2. When I try to submit a form with no title
-    *  
+    *You will get an error message of "Title Required"
+3. When I try to submit a form with no content
 # Remove Questions
 
 ## Questions
