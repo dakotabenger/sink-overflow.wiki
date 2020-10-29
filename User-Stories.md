@@ -107,26 +107,84 @@ As a logged-in user, I want to be able to post questions so that I can get answe
    > Yes.
 
 ## Acceptance Criteria
+
 1. Given that I'm a user who is not signed in
    * You would be redirected to the /log-in page
 2. When I try to submit a form with no title
     *You will get an error message of "Title Required"
 3. When I try to submit a form with no content
+   * You will get an error message of "Content Required"
+4. Given that I submit a form with a title that is more than 50 characters long.
+   * You will get an error message of "Title is too long, should not be more than 50 characters long."
+5. Given that I submit a form with an acceptable value for title and content.
+   * You will be redirected to the question's page.
+
 # Remove Questions
 
+As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
+
 ## Questions
+
+* Will there be a delete question button under every question?
+  > No, there would only be a delete button for question of which you are the owner.
+* Where will the delete button reside?
+  > Within the question's page.
+* Will there be a confirmation for deleting questions?
+  > Yes, once users confirm that they want to delete their question they will be redirected to the "/" page.
+* What will happen if user's decline the confirmation?
+  > User's will stay on the question's page.
+* What will happen to the related data for the question(answers, votes, comments)
+  > All related data will be deleted
+
 
 ## Acceptance Criteria
 
+TODO
+
 # Edit Questions
 
+As an authorized user, I want to be able to edit my questions so that it's content/title will change.
+
 ## Questions
+
+* Will I be able to edit the title of the question?
+  > Yes, the title field is editable.
+* Will I be able to edit the content of my question?
+  > Yes, the content field is editable.
+* Will I be shown confirmation?
+  > No
+* Where will the edit button reside?
+  > In the question's page
+* Once I press the edit button where will I go?
+  > You would be redirected to a form with values already filled in.
+* How will I save my edits?
+  > There will be a save button at the end of the form which would redirect you to the question's page.
+* Will I be able to cancel my request?
+  > There will be a cancel button at the end of the form which would redirect you back to the question's page.
+
 
 ## Acceptance Criteria
 
 # View Questions 
 
+As an unauthorized user, I want to be able to view questions on the home page.
+
 ## Questions 
+
+* How would those questions be ordered?
+  > The questions will be ordered by vote Count exclusively....for now.
+* What data will be shown for questions on the home page?
+  > We will show the voteCount, title, question, and the username of the person who created it, and the amount of answers it has.
+* Is the feed filterable or will it just show top questions of all time?
+  > That can come later.
+* If I click on question where would I go?
+  > To the question's page.
+* Will I see answers and comments and upvotes/downvotes on the question's page.
+  > Yes that is essential.
+* If I am the owner of the question, will my question page look different?
+  > Yes, you will have actions available on your question.
+* If i am an unauthorized user will I be able to add answers, comments. or vote?
+  > No, you will be redirected to the /log-in page.
 
 ## Acceptance Criteria
 
