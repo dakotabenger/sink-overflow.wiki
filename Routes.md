@@ -1,3 +1,10 @@
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
+
+
+
 /	                              GET	Get an HTML-based list of all questions
 /questions/13	                      GET	See the details of question with id of 13
 /questions/new	                      GET	Show a form to create a new quesiton
