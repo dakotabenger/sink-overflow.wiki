@@ -74,6 +74,10 @@ As a first-time user who just wants to demo sink overflow, I want to be able to 
 
 ## Questions
 
+*Where would user's have the option to log in as demo user.
+> In the login form there will be a button to alternatively login as the demo user.
+
+
 ## Acceptance Criteria
 
 
@@ -105,6 +109,9 @@ As a logged-in user, I want to be able to post questions so that I can get answe
    > Yes, it will redirect you back to the last page you were on.
 *  Will there be a separate page for the form?
    > Yes.
+* How will the users access this page?
+   > Through a button/link in the main nav menu.
+
 
 ## Acceptance Criteria
 
@@ -185,6 +192,10 @@ As an unauthorized user, I want to be able to view questions on the home page.
   > Yes, you will have actions available on your question.
 * If i am an unauthorized user will I be able to add answers, comments. or vote?
   > No, you will be redirected to the /log-in page.
+* How many questions are we going to show on the homepage?
+   > Top 25
+* Will I be able to see the answer for that question?
+   > Yes but not on the feed you'd have to go to the individual question.
 
 ## Acceptance Criteria
  TODO
@@ -209,6 +220,8 @@ As a logged-in user, I want to be able to answer questions so that I can help th
    > Yes.
 * Will there be a char limit to post my answers
    > Yes decide with the group
+* If I am not logged in when trying to create a answer where will I be redirected?
+   > To the /log-in route
 
 ## Acceptance Criteria
 
@@ -338,6 +351,7 @@ As an authorized user I want to be able to make a comment under answers so I can
 * What kind of form will it be?
    > It will be a text area form at first.
 
+
 ## Acceptance Criteria 
 TO DO 
 # Edit Comment 
@@ -350,6 +364,8 @@ As an authorized user I want to be able to edit comments that I have posted so t
 * What kind of input will the form have?
    > The form will have a text area input for content.
 
+
+
 ## Acceptance Criteria 
 TODO
 # Delete Comments 
@@ -359,6 +375,8 @@ As a authorized user I want to be able to delete my comments so that they aren't
    > You'll be able to click a button next to your comment.
 * What will happen when I click the button?
    > The comment will be deleted and the page will reload.
+* If I am not logged in when trying to create a comment where will I be redirected?
+   > To the /log-in route
 
  
 ## Acceptance Criteria 
@@ -370,5 +388,6 @@ As a user I want to be able to see comments from all users on a given answers so
    > Yes
 * Where will the comments be seen?
    > They will be seen below it's given answer.
+
 
 ## Acceptance Criteria
