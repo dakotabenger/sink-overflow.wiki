@@ -41,7 +41,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 # Signup
 
-As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Bluebird.
+As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access sink overflow.
 
 ## Questions
 
@@ -70,7 +70,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 
 # Demo User
 
-As a first-time user who just wants to demo Bluebird, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Bluebird without having to go through the trouble of creating a new account.
+As a first-time user who just wants to demo sink overflow, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access sink overflow without having to go through the trouble of creating a new account.
 
 ## Questions
 
