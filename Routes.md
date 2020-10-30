@@ -1,7 +1,8 @@
-|Verb|Path|Meaning|
+| Verb|   Path               | description|
+| ----|----------------------|-------------|
 |GET|/|Get an HTML-based list of all questions|
 |GET|/questions/13|See the details of question with id of 13|
-|	GET	|	/questions/new	|	Show a form to create a new quesiton	|
+|	GET	|	/questions/new	|	Show a form to create a new question	|
 |	POST	|	/questions/	|	Create a new question	|
 |	GET	|	/questions/13/edit	|	Show the edit form for your question with the id of 13	|
 |	POST	|	/questions/13	|	Update the question with the submitted details	|
