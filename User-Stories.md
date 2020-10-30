@@ -282,7 +282,7 @@ As an unauthorized user, I want to be able to view questions on the home page.
 * If i am an unauthorized user will I be able to view answers, comments. or vote?
   > Yes .
 
-# Votes (UP)
+# Votes (UP/DOWN)
 
 As an authorized user, I want to be able to upVote/downVote a question so that I can show that I like/not-like it anymore
 ## Questions
@@ -293,7 +293,7 @@ As an authorized user, I want to be able to upVote/downVote a question so that I
 * After I vote does the count changes?
    > yes total count of upVote and downVote get adjusted accordingly
  * Can I vote my question?
-  > No
+   > No
 
 As an authorized user, I want to be able to upVote/downVote a answer so that I can show that I like/not-like it anymore
 ## Questions
@@ -304,7 +304,7 @@ As an authorized user, I want to be able to upVote/downVote a answer so that I c
 * After I vote does the count changes?
    > yes total count of upVote and downVote get adjusted accordingly
  * Can I vote my answer?
-  > No
+   > No
 
 
 
