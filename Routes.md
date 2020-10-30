@@ -1,7 +1,7 @@
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| Verb|   Path      | description|
+| ----|-------------|-------------|
+| GET | Title       |text
+| GET | Text        |
 
 
 
