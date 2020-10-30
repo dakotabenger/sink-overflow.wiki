@@ -9,6 +9,14 @@
 | POST|/questions/13/delete|Deletes a question with the id of 13|
 | GET |/users/22/questions   |Gets an HTML based list of questions for user with id of 22|
 
+| Verb|   Path               | description|
+|GET| /questions/13/answers|Get an HTML-based list of all the answers for question 13|
+|GET|/questions/13/answers/new|Shows a form to create a new answer for question with id 13|
+|POST|/questions/13/answers|Creates a new answer for question 13|
+|GET|/questions/13/answers/1/edit|Shows a form to edit your answer for question 13|
+|POST|/questions/13/answers/1|Update the answer with the submitted details|
+|POST|/questions/13/answers/1/delete|Deletes the answer with the id of 1 on the question with the id of 13|
+|GET|/users/22/answers|Gets an HTML based list of answers for user with id of 22
 
 
 
