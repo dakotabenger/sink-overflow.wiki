@@ -273,6 +273,8 @@ As an unauthorized user, I want to be able to view questions on the home page.
 
 * How would those answers be ordered?
   > The answers on the question/id page will be ordered by vote Count.
+* When an answer is downvoted or upVoted will the ordering get adjusted immediately?
+  > yes
 * What data will be shown for answers on the /question/id page for the owner of answers?
   > Will show the voteCount, answer, and the username of the person who answered it, edit and delete button.
 * What data will be shown for answers on the /question/id page for the NOT-owners of answers?
@@ -282,7 +284,7 @@ As an unauthorized user, I want to be able to view questions on the home page.
 * If i am an unauthorized user will I be able to view answers, comments. or vote?
   > Yes .
 
-# Votes (UP/DOWN)
+# Votes (UP)
 
 As an authorized user, I want to be able to upVote/downVote a question so that I can show that I like/not-like it anymore
 ## Questions
@@ -292,18 +294,28 @@ As an authorized user, I want to be able to upVote/downVote a question so that I
    > no redirection, user stays on the same page. However count of upVote and downVote changes
 * After I vote does the count changes?
    > yes total count of upVote and downVote get adjusted accordingly
- * Can I vote my question?
+ * Can I vote on my question?
    > No
 
 As an authorized user, I want to be able to upVote/downVote a answer so that I can show that I like/not-like it anymore
 ## Questions
-* How will I be able to downVote and upVote a answer?
+* How will I be able to downVote and upVote an answer?
    > there will be a downVote button and upVote button on question/id >>answer
 * Where will I be redirected after I vote?
    > no redirection, user stays on the same page.
 * After I vote does the count changes?
    > yes total count of upVote and downVote get adjusted accordingly
- * Can I vote my answer?
+ * Can I vote on my answer?
+   > No
+
+Bonus: As an authorized user, I want to be able to delete upVote/downVote a comment so that I can show that I do like/not-like it anymore
+* How will I be able to downVote and upVote a comment?
+   > there will be a downVote button and upVote button on question/id >>comment  or question/id>>answer>>comment
+* Where will I be redirected after I vote?
+   > no redirection, user stays on the same page.
+* After I vote does the count changes?
+   > yes total count of upVote and downVote get adjusted accordingly
+ * Can I vote on my comment?
    > No
 
 
