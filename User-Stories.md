@@ -329,25 +329,46 @@ Bonus: As an authorized user, I want to be able to delete upVote/downVote a comm
 # Comment
 
 # Create Comment
-
+As an authorized user I want to be able to make a comment under answers so I can communicate my thoughts on the answer.
 ## Questions 
+* How will I be able to make a comment?
+   > There will be a button on each answer to make a comment
+* What will happen when I press a button?
+   > A form will appear under the answer
+* What kind of form will it be?
+   > It will be a text area form at first.
 
 ## Acceptance Criteria 
-
+TO DO 
 # Edit Comment 
-
+As an authorized user I want to be able to edit comments that I have posted so that I can revise things I have said
 ## Questions 
+* How will I be able to edit a comment?
+   > There will be a button next to each of your comments
+* What will happen when I press the button?
+   > A form will populate where your comment is currently.
+* What kind of input will the form have?
+   > The form will have a text area input for content.
 
 ## Acceptance Criteria 
-
+TODO
 # Delete Comments 
-
+As a authorized user I want to be able to delete my comments so that they aren't available for viewing.
 ## Questions
+* How will I delete a comment?
+   > You'll be able to click a button next to your comment.
+* What will happen when I click the button?
+   > The comment will be deleted and the page will reload.
 
+ 
 ## Acceptance Criteria 
-
+TODO
 # Read Comments
-
+As a user I want to be able to see comments from all users on a given answers so that I can see what the community is saying.
 ## Questions
+* Will non-logged in users be able to see comments?
+   > Yes
+* Where will the comments be seen?
+   > They will be seen below it's given answer.
 
 ## Acceptance Criteria
