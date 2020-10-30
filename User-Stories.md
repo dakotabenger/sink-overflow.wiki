@@ -284,7 +284,7 @@ As an unauthorized user, I want to be able to view questions on the home page.
 * If i am an unauthorized user will I be able to view answers, comments. or vote?
   > Yes .
 
-# Votes (UP)
+# Votes (UP/DOWN)
 
 As an authorized user, I want to be able to upVote/downVote a question so that I can show that I like/not-like it anymore
 ## Questions
@@ -326,23 +326,7 @@ Bonus: As an authorized user, I want to be able to delete upVote/downVote a comm
 
 
 
-# Get Votes
-
-## Questions 
-
-## Acceptance Criteria
-
-# Post Vote
-
-## Questions 
-
-## Acceptance Criteria
-
-# Delete Vote 
-
-## Questions
-
-## Acceptance Criteria
+# Comment
 
 # Create Comment
 
