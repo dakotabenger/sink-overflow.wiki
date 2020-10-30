@@ -187,24 +187,108 @@ As an unauthorized user, I want to be able to view questions on the home page.
   > No, you will be redirected to the /log-in page.
 
 ## Acceptance Criteria
+ TODO
 
-# Read Answers 
+# Answers
 
-## Questions
-
-## Acceptance Criteria
-
-# Post Answers 
+As a logged-in user, I want to be able to answer questions so that I can help the community. 
 
 ## Questions
 
+* Will I be able to attach images to my answers?
+   > Yes a user will be able to add images.(talk it with the group)
+* Where will I be redirected after the answer is posted?
+   > You will be redirected to the question's (id) page. 
+* Will I be shown a confirmation message when I attempt to post an answer?
+   > No. 
+* Where will I be inputting my answers content?
+   > content will go into a text area input. 
+*  Will there be a cancel button that redirects you away from the form?
+   > Yes, it will redirect you back to the last page you were on.
+*  Will there be a separate page for the form?
+   > Yes.
+* Will there be a char limit to post my answers
+   > Yes decide with the group
+
 ## Acceptance Criteria
 
-# Delete Answers 
+1. Given that I'm a user who is not signed in
+   * You would be redirected to the /log-in page
+2. When I try to submit a form/answer with no content
+    *You will get an error message of “Content Required"
+3. Given that I submit a form/answer with max characters long.
+   * You will get an error message of “Answer is too long, should not be more than max(decide) characters long."
+5. Given that I submit a form with an acceptable value for title and content.
+   * You will be redirected to the question's page.
+
+# Remove Answers
+
+As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
 
 ## Questions
 
+* Will there be a delete question button under every answer?
+  > No, there would only be a delete button for answers you own.
+* Where will the delete button reside?
+  > Within the question's page but near the answer
+* Will there be a confirmation for deleting answers?
+  > Yes, once users confirm that they want to delete their answers they will be redirected to the question/id page?
+* What will happen if user's decline the confirmation?
+  > User's will stay on the question/id page where they can answer again if they want
+* What will happen to the related data for the answers(votes, comments)
+  > All related data will be deleted
+  > votes, answer counts will be adjusted
+
 ## Acceptance Criteria
+
+TODO
+
+# Edit Questions
+
+As an authorized user, I want to be able to edit my questions so that it's content will change.
+
+## Questions
+
+* Will I be able to edit the answer?
+  > Yes, the content field is editable.
+* Will I be shown confirmation?
+  > No
+* Where will the edit button reside?
+  > In the question/id>>answer>>edit button
+* Once I press the edit button where will I go?
+  > You would be redirected to a form with values already filled in.
+* How will I save my edits?
+  > There will be a save button at the end of the form which would redirect you to the question/id page.
+* Will I be able to cancel my request?
+  > There will be a cancel button at the end of the form which would redirect you back to the question/id page.
+
+
+## Acceptance Criteria
+
+# View Answers 
+
+As an unauthorized user, I want to be able to view questions on the home page.
+
+## Questions 
+
+* How would those answers be ordered?
+  > The answers on the question/id page will be ordered by vote Count.
+* What data will be shown for answers on the /question/id page for the owner of answers?
+  > Will show the voteCount, answer, and the username of the person who answered it, edit and delete button.
+* What data will be shown for answers on the /question/id page for the NOT-owners of answers?
+  > Will show the voteCount, answer, and the username of the person who answered it.
+* Will I see comments and upvotes/downvotes on the question/id>>answer page.
+  > Yes .
+* If i am an unauthorized user will I be able to view answers, comments. or vote?
+  > Yes .
+
+
+
+* Will I be able to downvote and upvote my own answer
+   > No, decide with the group (are we doing this with question?)
+
+
+
 
 # Get Votes
 
