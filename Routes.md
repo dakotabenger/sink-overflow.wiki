@@ -1,14 +1,6 @@
-
-
-
-
-
-
-
-
-**|Questions|||**
 | Verb|   Path               | description|
 | ----|----------------------|-------------|
+|**Questions**|||
 |GET|/|Get an HTML-based list of all questions|
 |GET|/questions/13|See the details of question with id of 13|
 |	GET	|	/questions/new	|	Show a form to create a new question	|
