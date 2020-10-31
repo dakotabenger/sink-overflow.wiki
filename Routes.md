@@ -8,9 +8,8 @@
 |	POST	|	/questions/13	|	Update the question with the submitted details	|
 |	POST	|	/questions/13/delete	|	Deletes a question with the id of 13	|
 |	GET	|	/users/22/questions	|	Gets an HTML based list of questions for user with id of 22	|
-| ----|----------------------|-------------|
+
 |Answers|||
-| ----|----------------------|-------------|
 |		|		|		|
 |	GET	|	/questions/13/answers	|	Get an HTML-based list of all the answers for question 13	|
 |	GET	|	/questions/13/answers/new	|	Shows a form to create a new answer for question with id 13.	|
