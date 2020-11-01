@@ -1,10 +1,6 @@
 # Login
----------
----------
 As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
-
 ### Questions
-
 * Will the user enter a username or an email address to login?
   > User will login via username and password
 * What routes should we use for login?
@@ -21,9 +17,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
   > Not yet -- maybe in a future story
 * Should logging in use session-based or use token-based authentication?
   > We will use session-based auth for now
-
-## Acceptance Criteria
-
+### Acceptance Criteria
 1.  Given that I'm a logged-out user and
     * When I'm on the /login route
     * Then there will be a login form with an email and password field and a "Login" button to submit the form.
@@ -41,11 +35,8 @@ As an unauthorized user, I want to be able to login to the website via a form, s
       * Then I will be redirected to the /login route
 
 # Signup
-
 As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access sink overflow.
-
-## Questions
-
+### Questions
 * Will the user enter a username and an email address to signup?
 * Will we confirm their password during signup?
 * What routes should we use for signup?
@@ -53,9 +44,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 * Will we allow OAuth authentication via a third party?
 * What happens if the user with the username or email already exists?
 * What happens if the user enters the wrong password confirmation?
-
-## Acceptance Criteria
-
+### Acceptance Criteria
 1. Given that I'm a user who has not signed up yet and
     * When I'm on the /signup route
     * Then there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
@@ -70,34 +59,20 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
     * Then I will still be logged in
 
 # Demo User
-
 As a first-time user who just wants to demo sink overflow, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access sink overflow without having to go through the trouble of creating a new account.
-
-## Questions
-
+### Questions
 *Where would user's have the option to log in as demo user.
 > In the login form there will be a button to alternatively login as the demo user.
-
-
-## Acceptance Criteria
-
-
+### Acceptance Criteria
 
 # Logout
-
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
-
-## Questions 
-
-## Acceptance Criteria
-
+### Questions 
+### Acceptance Criteria
 
 # Create Questions
-
 As a logged-in user, I want to be able to post questions so that I can get answers from the community. 
-
-## Questions
-
+### Questions
 * Will I be able to attach images to my question?
    > Yes a user will be able to add images.
 * Where will I be redirected after the question is posted?
@@ -112,10 +87,7 @@ As a logged-in user, I want to be able to post questions so that I can get answe
    > Yes.
 * How will the users access this page?
    > Through a button/link in the main nav menu.
-
-
-## Acceptance Criteria
-
+### Acceptance Criteria
 1. Given that I'm a user who is not signed in
    * You would be redirected to the /log-in page
 2. When I try to submit a form with no title
@@ -128,11 +100,8 @@ As a logged-in user, I want to be able to post questions so that I can get answe
    * You will be redirected to the question's page.
 
 # Remove Questions
-
 As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
-
-## Questions
-
+### Questions
 * Will there be a delete question button under every question?
   > No, there would only be a delete button for question of which you are the owner.
 * Where will the delete button reside?
@@ -143,18 +112,12 @@ As an authorized user, I want to be able to delete my questions so that they and
   > User's will stay on the question's page.
 * What will happen to the related data for the question(answers, votes, comments)
   > All related data will be deleted
-
-
-## Acceptance Criteria
-
+### Acceptance Criteria
 TODO
 
 # Edit Questions
-
 As an authorized user, I want to be able to edit my questions so that it's content/title will change.
-
-## Questions
-
+### Questions
 * Will I be able to edit the title of the question?
   > Yes, the title field is editable.
 * Will I be able to edit the content of my question?
@@ -169,16 +132,11 @@ As an authorized user, I want to be able to edit my questions so that it's conte
   > There will be a save button at the end of the form which would redirect you to the question's page.
 * Will I be able to cancel my request?
   > There will be a cancel button at the end of the form which would redirect you back to the question's page.
-
-
-## Acceptance Criteria
+### Acceptance Criteria
 
 # View Questions 
-
 As an unauthorized user, I want to be able to view questions on the home page.
-
-## Questions 
-
+### Questions 
 * How would those questions be ordered?
   > The questions will be ordered by vote Count exclusively....for now.
 * What data will be shown for questions on the home page?
@@ -197,16 +155,12 @@ As an unauthorized user, I want to be able to view questions on the home page.
    > Top 25
 * Will I be able to see the answer for that question?
    > Yes but not on the feed you'd have to go to the individual question.
-
-## Acceptance Criteria
+### Acceptance Criteria
  TODO
 
 # Answers
-
 As a logged-in user, I want to be able to answer questions so that I can help the community. 
-
-## Questions
-
+### Questions
 * Will I be able to attach images to my answers?
    > Yes a user will be able to add images.(talk it with the group)
 * Where will I be redirected after the answer is posted?
@@ -223,9 +177,7 @@ As a logged-in user, I want to be able to answer questions so that I can help th
    > Yes decide with the group
 * If I am not logged in when trying to create a answer where will I be redirected?
    > To the /log-in route
-
-## Acceptance Criteria
-
+### Acceptance Criteria
 1. Given that I'm a user who is not signed in
    * You would be redirected to the /log-in page
 2. When I try to submit a form/answer with no content
@@ -236,11 +188,8 @@ As a logged-in user, I want to be able to answer questions so that I can help th
    * You will be redirected to the question's page.
 
 # Remove Answers
-
 As an authorized user, I want to be able to delete my questions so that they and related data can no longer be accessed.
-
-## Questions
-
+### Questions
 * Will there be a delete question button under every answer?
   > No, there would only be a delete button for answers you own.
 * Where will the delete button reside?
@@ -252,17 +201,12 @@ As an authorized user, I want to be able to delete my questions so that they and
 * What will happen to the related data for the answers(votes, comments)
   > All related data will be deleted
   > votes, answer counts will be adjusted
-
-## Acceptance Criteria
-
+### Acceptance Criteria
 TODO
 
 # Edit Questions
-
 As an authorized user, I want to be able to edit my questions so that it's content will change.
-
-## Questions
-
+### Questions
 * Will I be able to edit the answer?
   > Yes, the content field is editable.
 * Will I be shown confirmation?
@@ -275,16 +219,11 @@ As an authorized user, I want to be able to edit my questions so that it's conte
   > There will be a save button at the end of the form which would redirect you to the question/id page.
 * Will I be able to cancel my request?
   > There will be a cancel button at the end of the form which would redirect you back to the question/id page.
-
-
-## Acceptance Criteria
+### Acceptance Criteria
 
 # View Answers 
-
 As an unauthorized user, I want to be able to view questions on the home page.
-
-## Questions 
-
+### Questions 
 * How would those answers be ordered?
   > The answers on the question/id page will be ordered by vote Count.
 * When an answer is downvoted or upVoted will the ordering get adjusted immediately?
@@ -298,10 +237,11 @@ As an unauthorized user, I want to be able to view questions on the home page.
 * If i am an unauthorized user will I be able to view answers, comments. or vote?
   > Yes .
 
-# Votes (UP/DOWN)
-
+# Votes question (UP/DOWN)
 As an authorized user, I want to be able to upVote/downVote a question so that I can show that I like/not-like it anymore
-## Questions
+### Acceptance Criteria 
+TO DO  
+### Questions
 * How will I be able to downVote and upVote a question?
    > there will be a downVote button and upVote button on every question on the home page
 * Where will I be redirected after I vote?
@@ -310,9 +250,12 @@ As an authorized user, I want to be able to upVote/downVote a question so that I
    > yes total count of upVote and downVote get adjusted accordingly
  * Can I vote on my question?
    > No
+### Acceptance Criteria 
+TO DO  
 
+# Votes answer (UP/DOWN)
 As an authorized user, I want to be able to upVote/downVote a answer so that I can show that I like/not-like it anymore
-## Questions
+### Questions
 * How will I be able to downVote and upVote an answer?
    > there will be a downVote button and upVote button on question/id >>answer
 * Where will I be redirected after I vote?
@@ -321,8 +264,11 @@ As an authorized user, I want to be able to upVote/downVote a answer so that I c
    > yes total count of upVote and downVote get adjusted accordingly
  * Can I vote on my answer?
    > No
+### Acceptance Criteria 
+TO DO  
 
-Bonus: As an authorized user, I want to be able to delete upVote/downVote a comment so that I can show that I do like/not-like it anymore
+# Bonus: Votes comment (UP/DOWN)
+As an authorized user, I want to be able to delete upVote/downVote a comment so that I can show that I do like/not-like it anymore
 * How will I be able to downVote and upVote a comment?
    > there will be a downVote button and upVote button on question/id >>comment  or question/id>>answer>>comment
 * Where will I be redirected after I vote?
@@ -331,44 +277,36 @@ Bonus: As an authorized user, I want to be able to delete upVote/downVote a comm
    > yes total count of upVote and downVote get adjusted accordingly
  * Can I vote on my comment?
    > No
-
-
-
 * Will I be able to downvote and upvote my own answer
    > No, decide with the group (are we doing this with question?)
-
-
-
+### Acceptance Criteria 
+TO DO 
 
 # Comment
-
-# Create Comment
+### Create Comment
 As an authorized user I want to be able to make a comment under answers so I can communicate my thoughts on the answer.
-## Questions 
+### Questions 
 * How will I be able to make a comment?
    > There will be a button on each answer to make a comment
 * What will happen when I press a button?
    > A form will appear under the answer
 * What kind of form will it be?
    > It will be a text area form at first.
-
-
-## Acceptance Criteria 
+### Acceptance Criteria 
 TO DO 
+
 # Edit Comment 
 As an authorized user I want to be able to edit comments that I have posted so that I can revise things I have said
-## Questions 
+### Questions 
 * How will I be able to edit a comment?
    > There will be a button next to each of your comments
 * What will happen when I press the button?
    > A form will populate where your comment is currently.
 * What kind of input will the form have?
    > The form will have a text area input for content.
-
-
-
 ## Acceptance Criteria 
 TODO
+
 # Delete Comments 
 As a authorized user I want to be able to delete my comments so that they aren't available for viewing.
 ## Questions
@@ -377,18 +315,15 @@ As a authorized user I want to be able to delete my comments so that they aren't
 * What will happen when I click the button?
    > The comment will be deleted and the page will reload.
 * If I am not logged in when trying to create a comment where will I be redirected?
-   > To the /log-in route
-
- 
-## Acceptance Criteria 
+   > To the /log-in route 
+### Acceptance Criteria 
 TODO
+
 # Read Comments
 As a user I want to be able to see comments from all users on a given answers so that I can see what the community is saying.
-## Questions
+### Questions
 * Will non-logged in users be able to see comments?
    > Yes
 * Where will the comments be seen?
    > They will be seen below it's given answer.
-
-
 ## Acceptance Criteria
