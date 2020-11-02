@@ -10,7 +10,7 @@
 
 * unique index on username
 * unique index on email
-* User has many  
+* Users has many  
  questions  
  answers  
  comments  
@@ -24,9 +24,9 @@
 |content| text| not null|
 |userId|integer	|not null, foreign key|
 
-* Questions belong to user  
+* Questions belong to users  
 * Questions have many  
-answer    
+answers    
 votes    
 
 # Answers
@@ -37,10 +37,10 @@ votes
 |userId|integer	|not null, foreign key|
 |questionId|integer|not null, foreign key|
 
-* Answer belongs to     
-question    
-user    
-* Answer has many     
+* Answers belongs to     
+questions    
+users    
+* Answers has many     
 votes    
 comments    
 
@@ -52,9 +52,9 @@ comments
 |userId|integer	|not null, foreign key|
 |answerId|integer|not null, foreign key|
 
-Comment belongs to     
-user     
-answer     
+Comments belongs to     
+users     
+answers     
 
 # Votes
 |column name	|data type	|details|
@@ -65,7 +65,7 @@ answer
 |answerId|integer|not null, foreign key|
 |questionId|integer|not null, foreign key|
 
-Vote belongs to     
-answer     
-question     
-user     
+Votes belongs to     
+answers     
+questions     
+users     
