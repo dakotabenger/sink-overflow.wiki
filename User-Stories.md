@@ -64,17 +64,18 @@ As a first-time user who just wants to demo sink overflow, I want to be able to 
 *Where would user's have the option to log in as demo user.
 > In the login form there will be a button to alternatively login as the demo user.
 ### Acceptance Criteria
-1. Given that I’m a first-time user on Sink Overflow and want to demo the site without having to make an account
-* When I’m on the log-in page, confronted by the blank “email” and “password” fields, and I click on the button that says “demo user login”
-* Then I will be logged in as a “demo user” and redirected to the homepage at the / route. 
+1. Given that I’m a first-time user on Sink Overflow and want to demo the site without having to make an account 
+    * When I’m on the log-in page, confronted by the blank “email” and “password” fields, and I click on the button that says “demo user 
+      login”
+    * Then I will be logged in as a “demo user” and redirected to the homepage at the / route. 
 
 # Logout
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 ### Questions 
 ### Acceptance Criteria
 1. Given that I want to log out of my session to prevent other users on the device from accessing my account
-* When I go to the navigation bar and click the log out button
-* Then I am logged out of my session and the next user will be able to log into their account without having access to mine.
+    * When I go to the navigation bar and click the log out button
+    * Then I am logged out of my session and the next user will be able to log into their account without having access to mine.
 
 # Create Questions
 As a logged-in user, I want to be able to post questions so that I can get answers from the community. 
