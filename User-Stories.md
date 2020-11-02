@@ -298,7 +298,20 @@ TO DO
  * Can I vote on my question?
    > No
 ### Acceptance Criteria 
-TO DO  
+1. Given that I'm a user who is not signed in
+   * There will be no UP/DOWN vote for questions
+2. Given that I'm a user who is signed in and is not the owner of the question.
+   * There will be UP/DOWN vote for that question
+3. Given that I'm a user who is signed in and is the owner of the question.
+   * There will be no UP/DOWN vote for that question
+4. Given that I'm a user who is signed in and is the NOT owner of the question and I UP/DOWN vote a question.
+   * UP/DOWN vote count for that question will be updated.
+5. Given that I'm a user who is signed in and is the NOT owner of the question and after I UP/DOWN vote a question.
+   * You will stay at the same page. Vote count will update. 
+6. Given that I'm a user who is signed in and is the owner of the question and I try to change the vote.
+   * If you had up voted a question, you will see down vote and vice versa.
+7. Once vote is changed
+   * vote count update accordingly
 
 # Votes answer (UP/DOWN)
 As an authorized user, I want to be able to upVote/downVote a answer so that I can show that I like/not-like it anymore
@@ -312,7 +325,20 @@ As an authorized user, I want to be able to upVote/downVote a answer so that I c
  * Can I vote on my answer?
    > No
 ### Acceptance Criteria 
-TO DO  
+1. Given that I'm a user who is not signed in
+   * There will be no UP/DOWN vote for answer
+2. Given that I'm a user who is signed in and is not the owner of the answer.
+   * There will be UP/DOWN vote for that answer
+3. Given that I'm a user who is signed in and is the owner of the answer.
+   * There will be no UP/DOWN vote for that answer
+4. Given that I'm a user who is signed in and is the NOT owner of the answer and I UP/DOWN vote a answer.
+   * UP/DOWN vote count for that answer will be updated.
+5. Given that I'm a user who is signed in and is the NOT owner of the answer and after I UP/DOWN vote a answer.
+   * You will stay at the same page. Vote count will update. 
+6. Given that I'm a user who is signed in and is the owner of the answer and I try to change the vote.
+   * If you had up voted an answer, you will see down vote and vice versa.
+7. Once vote is changed
+   * vote count update accordingly
 
 # Bonus: Votes comment (UP/DOWN)
 As an authorized user, I want to be able to delete upVote/downVote a comment so that I can show that I do like/not-like it anymore
