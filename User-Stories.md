@@ -87,6 +87,7 @@ As a logged-in user, I want to be able to post questions so that I can get answe
    > Yes.
 * How will the users access this page?
    > Through a button/link in the main nav menu.
+
 ### Acceptance Criteria
 1. Given that I'm a user who is not signed in
    * You would be redirected to the /log-in page
@@ -112,8 +113,13 @@ As an authorized user, I want to be able to delete my questions so that they and
   > User's will stay on the question's page.
 * What will happen to the related data for the question(answers, votes, comments)
   > All related data will be deleted
+
 ### Acceptance Criteria
-TODO
+1. Given that I try to remove a question that is not my own?
+  * This will not be possible as the delete button will only show up if it is your own question.
+2. Given that I try to go to a removed question's page
+  * 404. Page Not Found
+
 
 # Edit Questions
 As an authorized user, I want to be able to edit my questions so that it's content/title will change.
@@ -132,7 +138,18 @@ As an authorized user, I want to be able to edit my questions so that it's conte
   > There will be a save button at the end of the form which would redirect you to the question's page.
 * Will I be able to cancel my request?
   > There will be a cancel button at the end of the form which would redirect you back to the question's page.
+
 ### Acceptance Criteria
+1. Given that I try to edit a question that is not my own?
+    *This will not be possible as the edit button will only show up if it is your own question.
+2. When I try to submit a form with no title
+    *You will get an error message of "Title Required"
+3. When I try to submit a form with no content
+   * You will get an error message of "Content Required"
+4. Given that I submit a form with a title that is more than 50 characters long.
+   * You will get an error message of "Title is too long, should not be more than 50 characters long."
+5. Given that I submit a form with an acceptable value for title and content.
+   * You will be redirected to the question's page.
 
 # View Questions 
 As an unauthorized user, I want to be able to view questions on the home page.
@@ -155,8 +172,13 @@ As an unauthorized user, I want to be able to view questions on the home page.
    > Top 25
 * Will I be able to see the answer for that question?
    > Yes but not on the feed you'd have to go to the individual question.
+
 ### Acceptance Criteria
- TODO
+1. Given that I am logged in?
+  * You will have the ability to view as well as create edit and delete questions.
+2. Given that I am not logged in
+  * You will only have the ability to view/read.
+
 
 # Answers
 As a logged-in user, I want to be able to answer questions so that I can help the community. 
