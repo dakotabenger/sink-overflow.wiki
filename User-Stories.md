@@ -340,7 +340,12 @@ As an authorized user I want to be able to make a comment under answers so I can
 * What kind of form will it be?
    > It will be a text area form at first.
 ### Acceptance Criteria 
-TO DO 
+
+1. Given a logged in user
+    * There will be a create comment button
+2. Given a unauthorized user 
+    * There will not be a create comment button
+ 
 
 # Edit Comment 
 As an authorized user I want to be able to edit comments that I have posted so that I can revise things I have said
@@ -352,8 +357,12 @@ As an authorized user I want to be able to edit comments that I have posted so t
 * What kind of input will the form have?
    > The form will have a text area input for content.
 ## Acceptance Criteria 
-TODO
-
+1. Given a logged in user who "owns" the comment
+    * There will be a edit button
+2. Given a unauthorized user 
+    * There will not be a edit button
+3. Given a user who does not "own" the comment
+    *  There will not be a edit button 
 # Delete Comments 
 As a authorized user I want to be able to delete my comments so that they aren't available for viewing.
 ## Questions
@@ -364,8 +373,12 @@ As a authorized user I want to be able to delete my comments so that they aren't
 * If I am not logged in when trying to create a comment where will I be redirected?
    > To the /log-in route 
 ### Acceptance Criteria 
-TODO
-
+1. Given a logged in user
+    * There will be a delete button
+2. Given a unauthorized user 
+    * There will not be a delete button
+3. Given a user who does not "own" the comment
+    *  There will not be a delete button 
 # Read Comments
 As a user I want to be able to see comments from all users on a given answers so that I can see what the community is saying.
 ### Questions
@@ -374,3 +387,5 @@ As a user I want to be able to see comments from all users on a given answers so
 * Where will the comments be seen?
    > They will be seen below it's given answer.
 ## Acceptance Criteria
+
+All users will be able to read comments at /questions/:id
