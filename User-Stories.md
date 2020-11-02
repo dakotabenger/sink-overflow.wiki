@@ -202,10 +202,21 @@ As an authorized user, I want to be able to delete my questions so that they and
   > All related data will be deleted
   > votes, answer counts will be adjusted
 ### Acceptance Criteria
-TODO
+1. Given that I'm a user who is not signed in
+   * There will be no delete button for that answer
+2. Given that I'm a user who is signed in and is not the owner of the answer.
+   * There will be no delete button for that answer
+3. Given that I'm a user who is signed in and is the owner of the answer.
+   * There will be delete button for answer that you have written
+4. Given that I'm a user who is signed in and is the owner of the answer and I try to delete.
+   * will get a confirmation popup window. Once they confirm answer will be deleted. 
+5. Given that I'm a user who is signed in and is the owner of the answer and I try to delete and do not confirm.
+   * I will be redirected to the last page where i was
+6. Once answer is deleted
+   * Answer count and feed will update accordingly
 
-# Edit Questions
-As an authorized user, I want to be able to edit my questions so that it's content will change.
+# Edit Answers
+As an authorized user, I want to be able to edit my answers so that it's content will change.
 ### Questions
 * Will I be able to edit the answer?
   > Yes, the content field is editable.
@@ -220,6 +231,18 @@ As an authorized user, I want to be able to edit my questions so that it's conte
 * Will I be able to cancel my request?
   > There will be a cancel button at the end of the form which would redirect you back to the question/id page.
 ### Acceptance Criteria
+1. Given that I'm a user who is not signed in
+   * There will be no edit button for that answer
+2. Given that I'm a user who is signed in and is not the owner of the answer.
+   * There will be no edit button for that answer
+3. Given that I'm a user who is signed in and is the owner of the answer.
+   * There will be edit button for answer that you have written
+4. Given that I'm a user who is signed in and is the owner of the answer and I try to edit.
+   * will get a confirmation popup window. Once they confirm answer will be edited. 
+5. Given that I'm a user who is signed in and is the owner of the answer and I try to edit and do not confirm.
+   * I will be redirected to the last page where i was. edit history(form field) will not be saved
+6. Once answer is edited
+   * Answer with updated content will update accordingly
 
 # View Answers 
 As an unauthorized user, I want to be able to view questions on the home page.
@@ -236,6 +259,8 @@ As an unauthorized user, I want to be able to view questions on the home page.
   > Yes .
 * If i am an unauthorized user will I be able to view answers, comments. or vote?
   > Yes .
+### Acceptance Criteria
+All the users will be able to view the answers irrespective of if they are signed in or not. 
 
 # Votes question (UP/DOWN)
 As an authorized user, I want to be able to upVote/downVote a question so that I can show that I like/not-like it anymore
